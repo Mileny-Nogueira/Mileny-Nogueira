@@ -5,11 +5,6 @@
 - 🌱 Estudando Python
 - 😄 Pronomes: Ela/dela
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Mileny-Nogueira&show_icons=true&count_private=true&hide_border=true&title_color=FF99BE&icon_color=FF99BE&text_color=FFF&bg_color=0d1117" alt="Mileny Nogueira a github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mileny-Nogueira&layout=compact&hide_border=true&title_color=FF99BE&text_color=FFF&bg_color=0d1117" />
-</div>
-
 <div style="display: inline_block"><br>
   <img width="38px" height="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
   <img width="38px" height="38px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
